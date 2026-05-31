@@ -1,0 +1,9 @@
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+server/db/src/data/csv/
+client/src/data/
+

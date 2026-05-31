@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to subZero Starter Kit!</title>
+<link rel='stylesheet' href='https://cdn.jsdelivr.net/gh/kognise/water.css@latest/dist/light.min.css'>
+<style>
+    body {
+        width: 35em;
+        margin: 0 auto;
+    }
+    #explore a {
+        text-align: center;
+        display: inline-block;
+    }
+</style>
+<script>
+    function onLoad(){
+        var n = document.getElementsByClassName('location')
+        for (var i = 0; i < n.length; i++) {
+            n[i].innerHTML = window.location;
+        }
+    }
+</script>
+</head>
+<body onload="onLoad()">
+
+    <h1>Syntopicon Starter Kit!</h1>
+
+    <p>Your API is up and running.</p>
+
+
+    <h2>Explore</h2>
+    <table id="explore">
+        <tr>
+            <td><a href="explore/rest.html"><img src="explore/swagger.png" /><br />REST</a></td>
+          
+            <td><a href="explore/graphql.html"><img src="explore/graphql.png" /><br />GraphQL</a></td>
+        </tr>
+    </table>
+
+    <h2>API Endpoints</h2>
+    <ul>
+        <li><span class="location"></span>rest/</li>
+        <li><span class="location"></span>graphql/simple/</li>
+        <li><span class="location"></span>graphql/relay/</li>
+    </ul>
+
+</body>
+</html>

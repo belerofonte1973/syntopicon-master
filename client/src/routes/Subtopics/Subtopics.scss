@@ -1,0 +1,20 @@
+@import 'styles/variables/_layout';
+
+.subtopics--container {
+  position: $content-container-position;
+  width: $content-container-width;
+  height: 100vh;
+  display: flex;
+
+  .taxonomy--container {
+    position: relative;
+    width: 45vw;
+    height: 100%;
+    overflow: auto;
+  }
+
+  .full-width {
+    width: 100vw;
+    margin: 2em;
+  }
+}
